@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://osaibgp-rgb.github.io/omsaimedicalagencies.github.io/sitemap.xml
